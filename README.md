@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img src="assets/terminal-portrait.png" width="100%" alt="Chetan Sharma" />
+<img src="./assets/terminal-portrait.png" width="65%" alt="Chetan Sharma" />
 
 # Chetan Sharma
 
@@ -18,7 +18,7 @@ Focused on backend engineering and building better systems.
 
 ---
 
-## 01. About Me
+## About Me
 
 I'm a Computer Science undergraduate pursuing **B.Tech in Computer Science at Lovely Professional University**.
 
@@ -30,7 +30,7 @@ My focus is on writing clean, maintainable code and understanding how production
 
 ---
 
-## 02. Current Focus
+## Current Focus
 
 - Building reliable and scalable backend applications.
 - Designing secure REST APIs and authentication systems.
@@ -40,7 +40,7 @@ My focus is on writing clean, maintainable code and understanding how production
 
 ---
 
-## 03. Tech Stack
+## Tech Stack
 
 <div align="center">
 
@@ -71,7 +71,7 @@ My focus is on writing clean, maintainable code and understanding how production
 
 <br/>
 
-<img src="https://img.shields.io/badge/REST%20APIs-8B6F52?style=flat-square" />
+<img src="https://img.shields.io/badge/REST_APIs-8B6F52?style=flat-square" />
 <img src="https://img.shields.io/badge/JWT-A98762?style=flat-square" />
 
 </td>
@@ -99,44 +99,37 @@ My focus is on writing clean, maintainable code and understanding how production
 
 ---
 
-## 04. GitHub Statistics
+## GitHub Statistics
 
 <div align="center">
 
-<a href="https://github.com/chetansharma2428">
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=chetansharma2428&show_icons=true&hide_border=true&bg_color=F8F5EF&title_color=65452F&text_color=4A4036&icon_color=8B6F52&include_all_commits=true" />
-</a>
-<a href="https://github.com/chetansharma2428">
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=chetansharma2428&layout=compact&hide_border=true&bg_color=F8F5EF&title_color=65452F&text_color=4A4036" />
-</a>
+<img src="https://img.shields.io/github/followers/chetansharma2428?label=Followers&style=for-the-badge&color=8B6F52&logo=github&logoColor=white" />
+
+<img src="https://img.shields.io/badge/GitHub%20Profile-View%20Repositories-65452F?style=for-the-badge&logo=github&logoColor=white" />
 
 <br/><br/>
 
-<img width="75%" src="https://streak-stats.demolab.com?user=chetansharma2428&hide_border=true&background=F8F5EF&ring=8B6F52&fire=8B6F52&currStreakLabel=65452F&sideLabels=65452F&dates=817467&currStreakNum=24211D&sideNums=24211D" alt="GitHub streak" />
+<img width="65%" src="https://streak-stats.demolab.com?user=chetansharma2428&hide_border=true&background=F8F5EF&ring=8B6F52&fire=8B6F52&currStreakLabel=65452F&sideLabels=65452F&dates=817467&currStreakNum=24211D&sideNums=24211D" alt="GitHub contribution streak" />
 
 </div>
 
 ---
 
-## 05. Contribution Activity
+## Contribution Activity
 
 <div align="center">
 
-**Contribution Graph**
-
-<img src="https://ghchart.rshah.org/8B6F52/chetansharma2428" width="100%" alt="Contribution graph" />
+<img src="https://ghchart.rshah.org/8B6F52/chetansharma2428" width="100%" alt="GitHub contribution graph" />
 
 <br/><br/>
 
-**Contribution Snake**
-
-<img src="https://raw.githubusercontent.com/chetansharma2428/chetansharma2428/output/github-contribution-grid-snake.svg" width="100%" alt="Contribution snake animation" />
+<img src="https://raw.githubusercontent.com/chetansharma2428/chetansharma2428/output/github-contribution-grid-snake.svg" width="100%" alt="Animated contribution snake" />
 
 </div>
 
 ---
 
-## 06. Learning Roadmap
+## Learning Roadmap
 
 <div align="center">
 
@@ -172,7 +165,7 @@ My focus is on writing clean, maintainable code and understanding how production
 
 ---
 
-## 07. Let's Connect
+## Let's Connect
 
 <div align="center">
 
@@ -180,18 +173,10 @@ Always open to connecting with developers, sharing knowledge and exploring inter
 
 <br/>
 
-<a href="https://github.com/chetansharma2428">
-<img src="https://img.shields.io/badge/GitHub-24211D?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-<a href="https://www.linkedin.com/in/chetansharma2428">
-<img src="https://img.shields.io/badge/LinkedIn-8B6F52?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-<a href="https://www.instagram.com/chetan._.2413">
-<img src="https://img.shields.io/badge/Instagram-A98762?style=for-the-badge&logo=instagram&logoColor=white" />
-</a>
-<a href="mailto:chetann2601@gmail.com">
-<img src="https://img.shields.io/badge/Email-65452F?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
+[![GitHub](https://img.shields.io/badge/GitHub-24211D?style=for-the-badge&logo=github&logoColor=white)](https://github.com/chetansharma2428)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-8B6F52?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/chetansharma2428)
+[![Instagram](https://img.shields.io/badge/Instagram-A98762?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/chetan._.2413)
+[![Email](https://img.shields.io/badge/Email-65452F?style=for-the-badge&logo=gmail&logoColor=white)](mailto:chetann2601@gmail.com)
 
 <br/><br/>
 
